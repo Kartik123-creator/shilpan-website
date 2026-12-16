@@ -1,0 +1,30 @@
+import type { Metadata } from "next";
+import PageHero from "@/components/PageHero";
+import About from "@/components/About";
+import Stats from "@/components/Stats";
+import Process from "@/components/Process";
+import Brand from "@/components/Brand";
+import Cta from "@/components/Cta";
+import JsonLd from "@/components/JsonLd";
+import { breadcrumb } from "@/lib/breadcrumb";
+
+export const metadata: Metadata = {
+  title: "About Us",
+  description: "About Shilpan Wire & Cable, a copper winding wire manufacturer at Vibrant Eureka Industrial Park, Dahegam, Gandhinagar. Our process, quality and brand.",
+  alternates: { canonical: "/about" },
+  openGraph: { url: "/about", title: "About Shilpan Wire & Cable" },
+};
+
+export default function AboutPage() {
+  return (
+    <>
+      <JsonLd data={breadcrumb("About", "/about")} />
+      <PageHero crumb="About" title="Built on Pure Copper" text="Who we are, how every coil is made, and the brand that carries it." />
+      <About />
+      <Stats />
+      <Process />
+      <Brand />
+      <Cta />
+    </>
+  );
+}
