@@ -61,12 +61,22 @@ export default function Header() {
             {NAV.map((n, i) => (
               <li key={n.href} style={{ "--i": i } as React.CSSProperties}>
                 <TLink href={n.href} className={pathname === n.href ? "active" : undefined} aria-current={pathname === n.href ? "page" : undefined}>
+                  <span className="mi" aria-hidden="true">0{i + 1}</span>
                   {n.label}
                 </TLink>
               </li>
             ))}
-            <li className="menu-cta" style={{ "--i": NAV.length } as React.CSSProperties}>
-              <a href="tel:+919925195506">+91 99251 95506</a>
+            <li className="menu-extra" style={{ "--i": NAV.length } as React.CSSProperties}>
+              <p className="m-tag">Powering a Better Tomorrow</p>
+              <div className="m-contacts">
+                <a href="tel:+919925195506"><small>Darshan Patel</small>+91 99251 95506</a>
+                <a href="tel:+919724055318"><small>Smit Darji</small>+91 97240 55318</a>
+                <a href="mailto:shilpanwiresandcables@gmail.com" className="m-mail"><small>Email</small>shilpanwiresandcables@gmail.com</a>
+              </div>
+              <div className="m-btns">
+                <TLink href="/contact" className="btn btn-gold"><span>Get a Quote</span></TLink>
+                <a href="https://wa.me/919925195506" target="_blank" rel="noopener" className="btn m-wa"><span>WhatsApp</span></a>
+              </div>
             </li>
           </ul>
         </nav>
