@@ -11,7 +11,13 @@ export default function Contact() {
         <a href="mailto:shilpanwiresandcables@gmail.com"><span className="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="M22 6l-10 7L2 6" /></svg></span><span><small>Email</small><b>shilpanwiresandcables@gmail.com</b></span></a>
         <div className="i"><span className="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg></span><span><small>Factory</small><b>Plot No. 30, Vibrant Eureka Industrial Park, Zak Kadadra Rd., Dahegam, Gandhinagar – 382330, Gujarat</b></span></div>
       </div>
-      <div className="map"><iframe loading="lazy" title="Shilpan Wire & Cable location map" src="https://maps.google.com/maps?q=Vibrant%20Eureka%20Industrial%20Park%2C%20Zak%2C%20Dahegam%2C%20Gandhinagar&z=14&output=embed"></iframe></div>
+      <div className="map">
+        <iframe width="100%" height="100%" loading="lazy" referrerPolicy="no-referrer-when-downgrade" title="Map: Shilpan Wire & Cable, Zak, Dahegam, Gandhinagar" src="https://maps.google.com/maps?q=Zak%2C%20Gujarat%20382330&z=14&output=embed"></iframe>
+        <a className="map-btn" href="https://www.google.com/maps/dir/?api=1&destination=23.0988802,72.7473981" target="_blank" rel="noopener">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z" /></svg>
+          Get directions
+        </a>
+      </div>
     </div>
     <form className="rv r" id="form">
       <h3>Request a Quote</h3>
