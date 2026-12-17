@@ -6,6 +6,8 @@ import Products from "@/components/Products";
 import Stats from "@/components/Stats";
 import Applications from "@/components/Applications";
 import Cta from "@/components/Cta";
+import JsonLd from "@/components/JsonLd";
+import { webPage } from "@/lib/webpage";
 
 export const metadata: Metadata = {
   title: { absolute: "Copper Winding Wire Manufacturer in Gujarat | Shilpan" },
@@ -15,6 +17,7 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
+      <JsonLd data={webPage("/", "Copper Winding Wire Manufacturer in Gujarat | Shilpan", "Insulated copper winding wires for pumps and motors from Dahegam, Gandhinagar, Gujarat.")} />
       <Hero />
       <Marquee />
       <About />

@@ -37,13 +37,11 @@ export const metadata: Metadata = {
     type: "website", url: "/", siteName: BUSINESS.name, locale: "en_IN",
     title: "Shilpan Wire & Cable – Insulated Copper Winding Wires, Gujarat",
     description: "Pure copper winding wires with polyester insulation, heat resistant up to 125°C. Made in Dahegam, Gandhinagar.",
-    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Shilpan Wire & Cable – Powering a Better Tomorrow" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Shilpan Wire & Cable – Insulated Copper Winding Wires",
     description: "Pure copper winding wires, heat resistant up to 125°C. Dahegam, Gandhinagar, Gujarat.",
-    images: ["/og-image.jpg"],
   },
   icons: {
     icon: [{ url: "/logo-mark.svg", type: "image/svg+xml" }, { url: "/favicon-32.png", sizes: "32x32", type: "image/png" }],
@@ -82,7 +80,6 @@ const jsonLd = {
       knowsAbout: ["Copper winding wire", "Insulated copper winding wire", "Submersible pump winding wire", "Motor winding wire"],
     },
     { "@type": "WebSite", "@id": `${U}#website`, url: U, name: BUSINESS.name, inLanguage: "en-IN", publisher: { "@id": `${U}#organization` } },
-    { "@type": "WebPage", "@id": `${U}#webpage`, url: U, name: title, isPartOf: { "@id": `${U}#website` }, about: { "@id": `${U}#business` }, primaryImageOfPage: `${U}og-image.jpg`, inLanguage: "en-IN" },
   ],
 };
 
