@@ -28,7 +28,7 @@ export default function Products() {
       </TLink>
       <TLink href="/contact" className="card rv" style={{transitionDelay:'.24s'}}>
         <div className="bg" style={{background:'radial-gradient(circle at 60% 30%,#3e7a60,#1f4a3a 60%,#0c2219)'}}></div>
-        <svg className="art" style={{width:'66%'}} viewBox="0 0 300 200"><rect x="30" y="40" width="240" height="120" rx="14" fill="#2b5f4b" stroke="#d9a93b" strokeWidth="3" /><use href="#sMark" x="40" y="66" width="50" height="50" /><text x="182" y="92" textAnchor="middle" fontFamily="Libre Baskerville" fontWeight="700" fontSize="28" fill="#f2c75c">SHILPAN</text><text x="182" y="112" textAnchor="middle" fontFamily="Plus Jakarta Sans" fontWeight="700" fontSize="9" letterSpacing="1" fill="#fff">PURE COPPER · SUPERIOR PERFORMANCE</text><rect x="60" y="128" width="180" height="16" rx="4" fill="#fff" opacity=".9" /></svg>
+        <svg className="art" style={{width:'66%'}} viewBox="0 0 300 200"><rect x="30" y="40" width="240" height="120" rx="14" fill="#2b5f4b" stroke="#d9a93b" strokeWidth="3" /><use href="#sMark" x="40" y="64" width="50" height="42" /><text x="182" y="92" textAnchor="middle" fontFamily="Libre Baskerville" fontWeight="700" fontSize="28" fill="#f2c75c">SHILPAN</text><text x="182" y="112" textAnchor="middle" fontFamily="Plus Jakarta Sans" fontWeight="700" fontSize="9" letterSpacing="1" fill="#fff">PURE COPPER · SUPERIOR PERFORMANCE</text><rect x="60" y="128" width="180" height="16" rx="4" fill="#fff" opacity=".9" /></svg>
         <span className="glare"></span><span className="num">03</span>
         <h3>Custom Sizes &amp; Packing</h3>
         <p>Tell us the gauge, weight and length you need. Every coil ships in Shilpan packaging with full traceability.</p>

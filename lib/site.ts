@@ -6,7 +6,6 @@ export const BUSINESS = {
   email: "shilpanwiresandcables@gmail.com",
   phones: [
     { name: "Darshan Patel", tel: "+91-99251-95506" },
-    { name: "Smit Darji", tel: "+91-97240-55318" },
   ],
   address: {
     streetAddress: "Plot No. 30, Vibrant Eureka Industrial Park, Zak Kadadra Rd.",
@@ -23,7 +22,7 @@ export const FAQS: { q: string; a: string }[] = [
   { q: "What insulation is used on the wire?", a: "Our wires use high-resistance polyester insulation, giving excellent insulation resistance and enhanced flexibility for long-term durability." },
   { q: "Is Shilpan wire made from pure copper?", a: "Yes. Every coil is manufactured from special winding-grade pure copper wire." },
   { q: "Where is Shilpan Wire & Cable located?", a: "Our factory is at Plot No. 30, Vibrant Eureka Industrial Park, Zak Kadadra Rd., Dahegam, Gandhinagar – 382330, Gujarat, India." },
-  { q: "How can I get a price quote?", a: "Call Darshan Patel on +91 99251 95506 or Smit Darji on +91 97240 55318, email shilpanwiresandcables@gmail.com, or use the quote form on this page to send your wire size and quantity on WhatsApp." },
+  { q: "How can I get a price quote?", a: "Call Darshan Patel on +91 99251 95506, email shilpanwiresandcables@gmail.com, or use the quote form on this page to send your wire size and quantity on WhatsApp." },
 ];
 
 export const NAV = [

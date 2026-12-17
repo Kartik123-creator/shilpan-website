@@ -1,10 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="82 10 156 156">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3cf6e"/><stop offset=".55" stop-color="#d9a93b"/><stop offset="1" stop-color="#b8861f"/></linearGradient>
-    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="320" height="200">
-      <path d="M200 28H130a30 30 0 0 0 0 60h60a30 30 0 0 1 0 60H112" fill="none" stroke="#fff" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M200 28H130a30 30 0 0 0 0 60h60a30 30 0 0 1 0 60H112" fill="none" stroke="#000" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-    </mask>
-  </defs>
-  <rect width="320" height="200" fill="url(#g)" mask="url(#m)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="34 10 288 240"><defs>
+  <linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0cf7a"/><stop offset=".55" stop-color="#d9a93b"/><stop offset="1" stop-color="#b8861f"/></linearGradient>
+  <mask id="sm" maskUnits="userSpaceOnUse" x="0" y="0" width="340" height="260">
+    <path d="M118 14H318L282 66H118Z" fill="#fff"/>
+    <path d="M120 40A45 45 0 0 0 120 130H200A45 45 0 0 1 200 220H20" fill="none" stroke="#fff" stroke-width="52"/>
+    <path d="M245 175A45 45 0 0 1 200 220H20" fill="none" stroke="#000" stroke-width="28"/>
+    <path d="M245 175A45 45 0 0 1 200 220H20" fill="none" stroke="#fff" stroke-width="16"/>
+    <path d="M0 190H91L37 250H0Z" fill="#000"/>
+  </mask>
+</defs>
+<rect width="340" height="260" fill="url(#sg)" mask="url(#sm)"/>
 </svg>

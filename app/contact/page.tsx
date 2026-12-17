@@ -10,7 +10,7 @@ import { FAQS, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact Us – Get a Quote",
-  description: "Get a copper winding wire quote from Shilpan Wire & Cable. Call +91 99251 95506 or +91 97240 55318, or visit us at Dahegam, Gandhinagar.",
+  description: "Get a copper winding wire quote from Shilpan Wire & Cable. Call Darshan Patel on +91 99251 95506 or visit us at Dahegam, Gandhinagar.",
   alternates: { canonical: "/contact" },
   openGraph: { url: "/contact", title: "Contact Shilpan Wire & Cable", images: [OG_IMAGE] },
 };

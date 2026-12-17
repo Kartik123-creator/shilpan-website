@@ -70,7 +70,6 @@ export default function Header() {
               <p className="m-tag">Powering a Better Tomorrow</p>
               <div className="m-contacts">
                 <a href="tel:+919925195506"><small>Darshan Patel</small>+91 99251 95506</a>
-                <a href="tel:+919724055318"><small>Smit Darji</small>+91 97240 55318</a>
                 <a href="mailto:shilpanwiresandcables@gmail.com" className="m-mail"><small>Email</small>shilpanwiresandcables@gmail.com</a>
               </div>
               <div className="m-btns">

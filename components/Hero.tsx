@@ -14,10 +14,7 @@ export default function Hero() {
         <ellipse cx="200" cy="370" rx="120" ry="14" fill="rgba(0,0,0,.25)" />
         <circle cx="200" cy="190" r="170" fill="rgba(217,169,59,.08)" stroke="rgba(217,169,59,.25)" strokeDasharray="4 10" className="spin" style={{animationDuration:'40s'}} />
         <circle cx="200" cy="190" r="130" fill="rgba(14,26,58,.6)" stroke="rgba(255,255,255,.08)" />
-        <g transform="translate(200 190) scale(1.15) translate(-156 -88)">
-          <path className="draw" d="M200 28H130a30 30 0 0 0 0 60h60a30 30 0 0 1 0 60H112" fill="none" stroke="#f2c75c" strokeWidth="3" strokeLinecap="round" />
-          <rect className="fillS" width="320" height="200" fill="url(#gd)" mask="url(#sMask)" />
-        </g>
+        <g className="fillS"><use href="#sMark" x="112" y="117" width="176" height="146" /></g>
       </svg>
     </div></div></div>
     <div className="s-content">

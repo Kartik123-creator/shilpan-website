@@ -10,8 +10,7 @@ export default function Brand() {
     <div className="brand-grid">
       <div className="b-hero rv z" id="bhero">
         <svg className="lg" viewBox="0 0 320 300" role="img" aria-label="Shilpan Wire &amp; Cable logo">
-          <path className="draw" d="M200 28H130a30 30 0 0 0 0 60h60a30 30 0 0 1 0 60H112" fill="none" stroke="#f2c75c" strokeWidth="3" strokeLinecap="round" />
-          <rect className="fillS" width="320" height="200" fill="url(#gd)" mask="url(#sMask)" />
+          <g className="fillS"><use href="#sMark" x="88" y="38" width="144" height="120" /></g>
           <g className="txt">
             <text x="160" y="222" textAnchor="middle" fontFamily="Libre Baskerville, Georgia, serif" fontWeight="700" fontSize="54" fill="#fff">SHILPAN</text>
             <g stroke="#fff" strokeWidth="4"><line x1="58" y1="238" x2="140" y2="238" /><line x1="58" y1="247" x2="140" y2="247" /><line x1="58" y1="256" x2="140" y2="256" /></g>

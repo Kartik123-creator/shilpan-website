@@ -21,7 +21,6 @@ export default function Footer() {
             <h4>Reach Us</h4>
             <ul>
               <li><a href="tel:+919925195506">+91 99251 95506</a></li>
-              <li><a href="tel:+919724055318">+91 97240 55318</a></li>
               <li><a href="mailto:shilpanwiresandcables@gmail.com" style={{ overflowWrap: "anywhere" }}>shilpanwiresandcables@gmail.com</a></li>
             </ul>
             <address style={{ fontStyle: "normal", marginTop: 10 }}>Plot No. 30, Vibrant Eureka Industrial Park, Zak Kadadra Rd., Dahegam, Gandhinagar – 382330, Gujarat, India</address>
