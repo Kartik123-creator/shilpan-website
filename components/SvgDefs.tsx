@@ -11,7 +11,7 @@ export default function SvgDefs() {
       <path d="M200 28H130a30 30 0 0 0 0 60h60a30 30 0 0 1 0 60H112" fill="none" stroke="#fff" strokeWidth="30" strokeLinecap="round" strokeLinejoin="round" />
       <path d="M200 28H130a30 30 0 0 0 0 60h60a30 30 0 0 1 0 60H112" fill="none" stroke="#000" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
     </mask>
-    <symbol id="sMark" viewBox="92 8 128 160"><rect width="320" height="200" fill="url(#gd)" mask="url(#sMask)" /></symbol>
+    <symbol id="sMark" viewBox="82 10 156 156"><rect width="320" height="200" fill="url(#gd)" mask="url(#sMask)" /></symbol>
     <symbol id="spool" viewBox="0 0 400 400">
       <ellipse cx="200" cy="362" rx="150" ry="18" fill="rgba(0,0,0,.25)" />
       <rect x="70" y="70" width="260" height="260" rx="130" fill="#1b2b57" />
@@ -21,7 +21,7 @@ export default function SvgDefs() {
         <g fill="none" stroke="rgba(110,50,15,.45)" strokeWidth="1.5"><circle cx="200" cy="200" r="109" /><circle cx="200" cy="200" r="99" /><circle cx="200" cy="200" r="89" /><circle cx="200" cy="200" r="79" /><circle cx="200" cy="200" r="69" /></g>
         <path d="M120 120 A114 114 0 0 1 280 110" stroke="rgba(255,255,255,.5)" strokeWidth="6" fill="none" strokeLinecap="round" />
         <circle cx="200" cy="200" r="56" fill="#0e1a3a" />
-        <use href="#sMark" x="168" y="160" width="64" height="80" />
+        <use href="#sMark" x="164" y="164" width="72" height="72" />
       </g>
     </symbol>
   </defs>
