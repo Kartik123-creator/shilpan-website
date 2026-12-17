@@ -108,8 +108,8 @@ header.scrolled .burger i{background:var(--head)}
 .s-bot{position:absolute;inset:58% 0 0 0;background:var(--bottom);transition:background .5s}
 .s-panel{position:absolute;left:0;top:38%;bottom:0;width:58%;background:var(--panel);clip-path:polygon(0 0,100% 0,88% 100%,0 100%);transform:translateX(-100%);transition:transform 1s .2s var(--ease),background .5s}
 .slide.active .s-panel{transform:none}
-.s-content{position:absolute;left:max(4%,calc((100% - 1220px)/2));top:46%;width:min(580px,90%);z-index:3}
-.s-content .ht{font-size:clamp(36px,5.4vw,74px);font-weight:800;margin-bottom:18px}
+.s-content{position:absolute;left:max(4%,calc((100% - 1220px)/2));top:46%;width:min(640px,90%);z-index:3}
+.s-content .ht{font-size:clamp(34px,min(5vw,6.6vh),72px);font-weight:800;margin-bottom:18px}
 .s-content .ht .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.06em}
 .s-content .ht .w>span{display:inline-block;transform:translateY(115%);transition:transform .9s var(--ease)}
 .slide.active .ht .w>span{transform:none}
@@ -453,3 +453,8 @@ html{overflow-x:clip}
   .menu{visibility:hidden;transition:transform .5s var(--ease),visibility 0s .5s}
   header.open .menu{visibility:visible;transition:transform .5s var(--ease),visibility 0s}
 }
+@media (max-width:860px){
+  .hero{min-height:780px}
+  .s-content{top:51%}
+}
+@media (max-width:360px){.s-content .ht{font-size:30px}.s-content p{font-size:14.5px}}
