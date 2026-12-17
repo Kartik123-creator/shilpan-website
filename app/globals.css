@@ -505,3 +505,20 @@ header.scrolled .sub{color:var(--gold-3)!important}
 .ph-mark{aspect-ratio:216/164}
 @media (max-width:860px){.logo .mark{width:52px;height:40px}}
 @media (max-width:600px){.logo .mark{width:50px;height:38px}}
+
+/* ===== keep floating badges inside the layout (no overflow past the content edge) ===== */
+.a-vis{padding-inline:26px}
+.b1{left:0}
+.b2{right:0}
+@media (max-width:860px){.a-vis{padding-inline:14px}.b1{left:0}.b2{right:0}}
+/* room so the floating WhatsApp / back-to-top buttons never cover the last footer line on phones */
+@media (max-width:600px){footer{padding-bottom:96px}}
+@media (max-width:860px){
+  .badge{padding:9px 12px;gap:10px;border-radius:13px}
+  .badge b{font-size:18px}
+  .badge small{font-size:11px}
+  .badge .ic{width:32px;height:32px;border-radius:9px}
+  .badge .ic svg{width:17px;height:17px}
+  .b1{left:26px;bottom:22px}
+  .b2{right:26px;top:22px}
+}
