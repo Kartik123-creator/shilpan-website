@@ -54,7 +54,7 @@ export default function Header() {
       <div className="container nav">
         <TLink href="/" className="logo" aria-label="Shilpan Wire & Cable – home">
           <svg className="mark" aria-hidden="true"><use href="#sMark" /></svg>
-          <span><b className="wm">SHILPAN</b><span className="sub"><i></i>Wire &amp; Cable</span></span>
+          <span><b className="wm">SHILPAN</b><span className="sub">WIRES &amp; CABLES</span></span>
         </TLink>
         <nav aria-label="Main">
           <ul className="menu" id="menu">

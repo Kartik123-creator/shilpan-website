@@ -9,7 +9,7 @@ export default function Footer() {
           <div>
             <TLink href="/" className="logo" style={{ marginBottom: 18 }} aria-label="Shilpan Wire & Cable – home">
               <svg className="mark" aria-hidden="true"><use href="#sMark" /></svg>
-              <span><b className="wm">SHILPAN</b><span className="sub"><i></i>Wire &amp; Cable</span></span>
+              <span><b className="wm">SHILPAN</b><span className="sub">WIRES &amp; CABLES</span></span>
             </TLink>
             <p style={{ maxWidth: 340 }}>Insulated copper winding wires from Gandhinagar, Gujarat. Pure copper, superior performance, powering a better tomorrow.</p>
           </div>

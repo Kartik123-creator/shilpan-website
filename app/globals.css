@@ -249,7 +249,7 @@ html:not(.js) #loader{display:none}
 .brand-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:28px}
 .b-hero{border-radius:28px;background:radial-gradient(circle at 70% 20%,#22386f,#0e1a3a 60%,#070d1f);padding:56px;display:grid;place-items:center;position:relative;overflow:hidden;min-height:440px}
 .b-hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(60deg,transparent 0 22px,rgba(255,255,255,.025) 22px 23px),repeating-linear-gradient(-60deg,transparent 0 22px,rgba(255,255,255,.025) 22px 23px)}
-.b-hero .lg{width:min(320px,80%);position:relative}
+.b-hero .lg{width:min(380px,86%);position:relative}
 .b-hero .lg .draw{stroke-dasharray:420;stroke-dashoffset:420;transition:stroke-dashoffset 2.2s var(--ease),opacity .6s 2.4s}
 .b-hero.in .lg .draw{stroke-dashoffset:0;opacity:0}
 .b-hero .lg .fillS,.b-hero .lg .txt{opacity:0;transition:opacity 1s 1.6s,transform 1s 1.6s var(--ease)}
@@ -487,3 +487,19 @@ html{overflow-x:clip}
 .b-hero .lg .fillS{opacity:0;transform:translateY(14px) scale(.9);transform-origin:center;transform-box:fill-box;transition:opacity 1s .2s,transform 1.2s .2s var(--ease)}
 .b-hero.in .lg .fillS{opacity:1;transform:none}
 .b-hero .lg .txt{transition-delay:.7s!important}
+
+/* ===== wordmark to match the client logo ===== */
+.wm{font-family:Tinos,"Times New Roman",serif!important;font-weight:700;letter-spacing:.03em}
+.sub{font:italic 700 10.5px/1 Poppins,sans-serif!important;letter-spacing:.05em;color:var(--gold-2)!important;margin-top:4px}
+header.scrolled .sub{color:var(--gold-3)!important}
+[data-theme=dark] header.scrolled .sub{color:var(--gold-2)!important}
+.sub i{display:none}
+.logo .mark{width:60px;height:46px}
+#loader .wm{font-family:Tinos,serif!important;font-size:34px}
+#loader .lm{width:140px;height:106px}
+.c-navy svg{width:104px;height:79px}
+.c-navy span{font-family:Tinos,serif;font-size:26px}
+.giant{font-family:Tinos,serif!important}
+.ph-mark{aspect-ratio:216/164}
+@media (max-width:860px){.logo .mark{width:52px;height:40px}}
+@media (max-width:600px){.logo .mark{width:50px;height:38px}}

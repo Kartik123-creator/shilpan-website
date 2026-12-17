@@ -14,7 +14,7 @@ export default function Hero() {
         <ellipse cx="200" cy="370" rx="120" ry="14" fill="rgba(0,0,0,.25)" />
         <circle cx="200" cy="190" r="170" fill="rgba(217,169,59,.08)" stroke="rgba(217,169,59,.25)" strokeDasharray="4 10" className="spin" style={{animationDuration:'40s'}} />
         <circle cx="200" cy="190" r="130" fill="rgba(14,26,58,.6)" stroke="rgba(255,255,255,.08)" />
-        <g className="fillS"><use href="#sMark" x="112" y="117" width="176" height="146" /></g>
+        <g className="fillS"><use href="#sMark" x="110" y="122" width="180" height="137" /></g>
       </svg>
     </div></div></div>
     <div className="s-content">

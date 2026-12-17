@@ -4,7 +4,7 @@ export default function Overlays() {
 <div id="loader" aria-hidden="true">
   <div>
     <svg className="lm" aria-hidden="true"><use href="#sMark" /></svg>
-    <div className="wm">SHILPAN</div><small>WIRE &amp; CABLE</small>
+    <div className="wm">SHILPAN</div><small>WIRES &amp; CABLES</small>
   </div>
 </div>
 <div id="progress"></div>

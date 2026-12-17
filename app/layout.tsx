@@ -8,6 +8,8 @@ import "@fontsource/plus-jakarta-sans/800.css";
 import "@fontsource/poppins/400.css";
 import "@fontsource/poppins/500.css";
 import "@fontsource/poppins/600.css";
+import "@fontsource/poppins/700-italic.css";
+import "@fontsource/tinos/700.css";
 import "./globals.css";
 import { SITE_URL, BUSINESS } from "@/lib/site";
 import SvgDefs from "@/components/SvgDefs";
