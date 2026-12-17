@@ -391,7 +391,13 @@ footer{background:#060b1a;color:rgba(255,255,255,.65);padding:70px 0 30px;font-s
   .theme{width:42px;height:42px}
   .stat b{font-size:40px}
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){
+  /* finish animations instantly instead of removing them, so end states (opacity:1 etc.) still apply */
+  *,*::before,*::after{animation-duration:.001ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0s!important}
+  html{scroll-behavior:auto}
+  .rv,.rv.l,.rv.r,.rv.z{opacity:1!important;transform:none!important}
+  .s-content .ht .w>span{transform:none!important}
+}
 
 /* ===== page transitions ===== */
 .page{animation:pageIn .9s var(--ease) both}
