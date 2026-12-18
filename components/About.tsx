@@ -17,6 +17,10 @@ export default function About() {
         <li>Enhanced flexibility</li>
         <li>Latest production technology</li>
       </ul>
+      <div className="founder">
+        <span className="f-av" aria-hidden="true">DP</span>
+        <span><b>Darshan Patel</b><small>CEO &amp; Founder, Shilpan Wire &amp; Cable</small></span>
+      </div>
       <TLink href="/contact" className="btn btn-navy mag"><span>Talk to Our Team</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M5 12h14M13 6l6 6-6 6" /></svg></TLink>
     </div>
     <div className="a-vis rv r">

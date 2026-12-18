@@ -522,3 +522,14 @@ header.scrolled .sub{color:var(--gold-3)!important}
   .b1{left:26px;bottom:22px}
   .b2{right:26px;top:22px}
 }
+
+/* founder */
+.founder{display:flex;align-items:center;gap:14px;margin:0 0 30px;padding:14px 18px;border-radius:16px;background:var(--surface);border:1px solid var(--line);width:fit-content;max-width:100%;transition:background .5s}
+.f-av{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--gold),var(--copper));color:var(--navy);font:800 16px "Plus Jakarta Sans";letter-spacing:.02em}
+.founder b{display:block;font:700 17px "Plus Jakarta Sans";color:var(--head)}
+.founder small{display:block;font-size:13.5px;color:var(--muted)}
+.f-founder{margin-top:12px;font-size:14px}
+.f-founder b{color:#fff;font-weight:600}
+/* contact: the long inquiry line sits as a readable caption, email breaks only after "@" */
+.info small{line-height:1.45;letter-spacing:0;font-size:13px;font-weight:500;color:var(--gold-2);margin-bottom:4px;max-width:330px}
+.info b.mail,.m-contacts .m-mail,.foot a[href^="mailto"]{overflow-wrap:normal!important;word-break:normal}

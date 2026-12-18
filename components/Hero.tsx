@@ -8,7 +8,7 @@ export default function Hero() {
   <div className="slide active">
     <div className="s-top"><svg className="wires" viewBox="0 0 1440 420" preserveAspectRatio="none"><g fill="none" stroke="#d9a93b" strokeWidth="1.5" opacity=".5"><path id="w1" d="M0 300 C300 200 500 380 800 250 S 1200 120 1440 200" /><path d="M0 340 C300 240 500 420 800 290 S 1200 160 1440 240" opacity=".5" /></g><circle r="4" fill="#f2c75c"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#w1" /></animateMotion></circle><circle r="3" fill="#fff"><animateMotion dur="5s" begin="2.5s" repeatCount="indefinite"><mpath href="#w1" /></animateMotion></circle></svg></div>
     <div className="s-bot"></div><div className="s-panel"></div>
-    <div className="s-tag">Powering a Better Tomorrow</div>
+    <div className="s-tag">Powering a Better Tomorrow™</div>
     <div className="s-art"><div className="par" data-depth="18"><div className="float">
       <svg className="big-logo" viewBox="0 0 400 400" role="img" aria-label="Shilpan S logo">
         <ellipse cx="200" cy="370" rx="120" ry="14" fill="rgba(0,0,0,.25)" />
@@ -19,7 +19,7 @@ export default function Hero() {
     </div></div></div>
     <div className="s-content">
       <h1 className="ht"><span className="w"><span style={{transitionDelay:'0.35s'}}>Copper</span></span> <span className="w"><span style={{transitionDelay:'0.44s'}}>Winding</span></span> <span className="w"><span style={{transitionDelay:'0.53s'}}>Wire</span></span> <span className="w"><span style={{transitionDelay:'0.62s'}}>Manufacturer</span></span> <span className="w"><span style={{transitionDelay:'0.71s'}}>in</span></span> <span className="w"><span style={{transitionDelay:'0.80s'}}>Gujarat</span></span></h1>
-      <p>Shilpan Wire &amp; Cable makes insulated copper winding wires in Dahegam, Gandhinagar. Pure copper, powering a better tomorrow.</p>
+      <p>Shilpan Wire &amp; Cable makes insulated copper winding wires in Dahegam, Gandhinagar. Pure copper, Powering a Better Tomorrow™.</p>
       <TLink href="/about" className="btn btn-line"><span>Discover Shilpan</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M5 12h14M13 6l6 6-6 6" /></svg></TLink>
     </div>
   </div>

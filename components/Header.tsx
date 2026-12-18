@@ -67,10 +67,10 @@ export default function Header() {
               </li>
             ))}
             <li className="menu-extra" style={{ "--i": NAV.length } as React.CSSProperties}>
-              <p className="m-tag">Powering a Better Tomorrow</p>
+              <p className="m-tag">Powering a Better Tomorrow™</p>
               <div className="m-contacts">
-                <a href="tel:+919925195506"><small>Darshan Patel</small>+91 99251 95506</a>
-                <a href="mailto:shilpanwiresandcables@gmail.com" className="m-mail"><small>Email</small>shilpanwiresandcables@gmail.com</a>
+                <a href="tel:+919925195506"><small>Inquiries &amp; information</small>+91 99251 95506</a>
+                <a href="mailto:shilpanwiresandcables@gmail.com" className="m-mail"><small>Email</small>shilpanwiresandcables@<wbr />gmail.com</a>
               </div>
               <div className="m-btns">
                 <TLink href="/contact" className="btn btn-gold"><span>Get a Quote</span></TLink>
