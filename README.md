@@ -20,5 +20,5 @@ npm run dev
 ```
 
 ## Deploy (Vercel)
-Import the repo in Vercel; no config needed. After adding a custom domain, set
+Live at https://shilpan.surveyconsolution.com (CNAME at Hostinger → Vercel). To move to another domain, set
 `NEXT_PUBLIC_SITE_URL=https://your-domain` so canonical URLs, sitemap and schema use it.

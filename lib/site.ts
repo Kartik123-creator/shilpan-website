@@ -1,4 +1,4 @@
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://shilpan-website.vercel.app").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://shilpan.surveyconsolution.com").replace(/\/$/, "");
 
 export const BUSINESS = {
   name: "Shilpan Wire & Cable",
