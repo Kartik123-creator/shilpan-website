@@ -547,3 +547,8 @@ header.scrolled .sub{color:var(--gold-3)!important}
 .btn-line svg{transition:transform .35s var(--ease)}
 /* counters: fixed-width digits so labels don't jitter while numbers count up */
 .stat b,.badge b,[data-count]{font-variant-numeric:tabular-nums}
+
+/* quote form: even spacing (fields own their bottom margin; rows add only a column gap) */
+.row{row-gap:0;column-gap:16px}
+/* back-to-top sits on the left on phones so it never covers buttons on the right */
+@media (max-width:600px){.top{right:auto;left:20px;bottom:24px;width:46px;height:46px}}

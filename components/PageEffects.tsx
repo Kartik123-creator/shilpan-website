@@ -154,9 +154,14 @@ export default function PageEffects() {
     if (form) {
       on(form, "submit", (e) => {
         e.preventDefault();
-        const val = (id: string) => encodeURIComponent(((form.querySelector(`#${id}`) as HTMLInputElement)?.value || "").trim());
-        const msg = `Hello Shilpan Wire & Cable,%0A%0AName: ${val("n")}%0APhone: ${val("p")}%0ACompany/City: ${val("c")}%0AWire size: ${val("s")}%0ARequirement: ${val("m")}`;
-        window.open(`https://wa.me/${WA}?text=${msg}`, "_blank", "noopener");
+        const val = (id: string) => ((form.querySelector(`#${id}`) as HTMLInputElement)?.value || "").trim();
+        // only include the fields the visitor actually filled in
+        const lines = [
+          ["Name", val("n")], ["Phone", val("p")], ["Company / City", val("c")],
+          ["Wire size", val("s")], ["Quantity & requirements", val("m")],
+        ].filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`);
+        const text = `Hello Shilpan Wire & Cable, I would like a quote.\n\n${lines.join("\n")}`;
+        window.open(`https://wa.me/${WA}?text=${encodeURIComponent(text)}`, "_blank", "noopener");
         form.reset();
         toast("Opening WhatsApp…");
       });
