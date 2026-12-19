@@ -69,6 +69,7 @@ const jsonLd = {
       "@type": "Organization", "@id": `${U}#organization`, name: BUSINESS.name, alternateName: "Shilpan Winding",
       url: U, logo: `${U}logo.png`, image: `${U}og-image.jpg`, slogan: BUSINESS.tagline, email: BUSINESS.email,
       founder: { "@type": "Person", name: BUSINESS.founder.name, jobTitle: BUSINESS.founder.title },
+      foundingDate: "2025",
       contactPoint: BUSINESS.phones.map((p) => ({
         "@type": "ContactPoint", telephone: p.tel, contactType: "sales", name: p.name, areaServed: "IN", availableLanguage: ["en", "gu", "hi"],
       })),

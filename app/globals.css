@@ -533,3 +533,11 @@ header.scrolled .sub{color:var(--gold-3)!important}
 /* contact: the long inquiry line sits as a readable caption, email breaks only after "@" */
 .info small{line-height:1.45;letter-spacing:0;font-size:13px;font-weight:500;color:var(--gold-2);margin-bottom:4px;max-width:330px}
 .info b.mail,.m-contacts .m-mail,.foot a[href^="mailto"]{overflow-wrap:normal!important;word-break:normal}
+
+/* about: founding story */
+.story{position:relative;margin:0 0 24px;padding:20px 22px 20px 24px;border-radius:16px;background:var(--soft);border-left:4px solid var(--gold);transition:background .5s}
+.story .since{display:inline-flex;align-items:center;gap:8px;font:800 12.5px "Plus Jakarta Sans";letter-spacing:.06em;text-transform:uppercase;color:var(--navy);background:var(--gold);padding:6px 12px;border-radius:999px;margin-bottom:12px}
+.story p{margin:0!important;color:var(--ink)!important;font-size:16.5px;line-height:1.7}
+.story b{color:var(--head);font-weight:700}
+
+.toast{visibility:hidden}.toast.show{visibility:visible}

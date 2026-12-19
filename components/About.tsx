@@ -8,6 +8,10 @@ export default function About() {
     <div className="about-copy rv l">
       <span className="eyebrow">About Shilpan</span>
       <h2 className="h2" style={{marginBottom:'22px'}}>Copper you can trust, <span className="grad">wound for performance</span></h2>
+      <div className="story">
+        <span className="since">Since 2025</span>
+        <p>Founded in 2025 by <b>Darshan Patel</b>, <b>Shilpan Wire &amp; Cable</b> makes copper winding wire for motor and pump makers from its factory in Dahegam, Gandhinagar. Under Darshan&apos;s leadership, every coil is built on pure winding-grade copper and consistent quality, Powering a Better Tomorrow™.</p>
+      </div>
       <p>Shilpan Wire &amp; Cable makes insulated copper winding wires at Vibrant Eureka Industrial Park, Dahegam, Gandhinagar. Every coil is made from special winding-grade copper and finished with high-resistance polyester insulation.</p>
       <p>As a copper winding wire manufacturer in Gujarat, we supply motor rewinders, pump makers and electrical workshops with insulated winding wire built to Shilpan standards.</p>
       <p>A motor or pump is only as reliable as the wire inside it. That is why we build for heat, flexibility and long service life, so your equipment keeps running and your customers keep trusting you.</p>
