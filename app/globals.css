@@ -541,3 +541,9 @@ header.scrolled .sub{color:var(--gold-3)!important}
 .story b{color:var(--head);font-weight:700}
 
 .toast{visibility:hidden}.toast.show{visibility:visible}
+
+/* hover fix: text-link buttons have no fill animation, so they must not clip their own arrow */
+.btn-line{overflow:visible;padding-right:8px}
+.btn-line svg{transition:transform .35s var(--ease)}
+/* counters: fixed-width digits so labels don't jitter while numbers count up */
+.stat b,.badge b,[data-count]{font-variant-numeric:tabular-nums}
