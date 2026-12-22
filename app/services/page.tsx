@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import Products from "@/components/Products";
+import ComingSoon from "@/components/ComingSoon";
 import Features from "@/components/Features";
 import Applications from "@/components/Applications";
 import Cta from "@/components/Cta";
@@ -23,6 +24,7 @@ export default function ServicesPage() {
       <JsonLd data={breadcrumb("Services", "/services")} />
       <PageHero crumb="Services" title="Winding Wire for Every Motor" text="Insulated copper winding wires for pumps, motors, transformers and rewinding workshops." />
       <Products />
+      <ComingSoon />
       <Features />
       <Applications />
       <Cta />
