@@ -12,7 +12,7 @@ export default function Footer() {
               <span><b className="wm">SHILPAN</b><span className="sub">WIRES &amp; CABLES</span></span>
             </TLink>
             <p style={{ maxWidth: 340 }}>Insulated copper winding wires from Gandhinagar, Gujarat. Pure copper, superior performance, Powering a Better Tomorrow™.</p>
-            <p className="f-founder">Founded by <b>Darshan Patel</b>, CEO &amp; Founder</p>
+            <p className="f-founder">Founded by <b>Darshan Zalavadiya</b>, CEO &amp; Founder</p>
           </div>
           <div>
             <h4>Quick Links</h4>
@@ -24,7 +24,7 @@ export default function Footer() {
               <li><a href="tel:+919925195506">+91 99251 95506</a></li>
               <li><a href="mailto:shilpanwiresandcables@gmail.com" style={{ overflowWrap: "anywhere" }}>shilpanwiresandcables@<wbr />gmail.com</a></li>
             </ul>
-            <address style={{ fontStyle: "normal", marginTop: 10 }}>Plot No. 30, Vibrant Eureka Industrial Park, Zak Kadadra Rd., Dahegam, Gandhinagar – 382330, Gujarat, India</address>
+            <address style={{ fontStyle: "normal", marginTop: 10 }}>Plot No. 30, Vibrant Eureka Industrial Park (Zak), Zak Kadadra Rd., Dahegam, Gandhinagar – 382330, Gujarat, India</address>
           </div>
         </div>
         <div className="giant" aria-hidden="true">SHILPAN</div>
