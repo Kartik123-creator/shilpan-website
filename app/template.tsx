@@ -19,7 +19,7 @@ export default function Template({ children }: { children: React.ReactNode }) {
     });
     const anims = layers.map((l, i) =>
       l.animate([{ transform: "translateY(0)" }, { transform: "translateY(-100%)" }], {
-        duration: 650, delay: 120 + i * 110, easing: "cubic-bezier(.76,0,.24,1)", fill: "forwards",
+        duration: (matchMedia("(max-width: 860px)").matches ? 480 : 650), delay: (matchMedia("(max-width: 860px)").matches ? 60 + i * 70 : 120 + i * 110), easing: "cubic-bezier(.76,0,.24,1)", fill: "forwards",
       })
     );
     const finish = () => {

@@ -593,3 +593,20 @@ header.scrolled .sub{color:var(--gold-3)!important}
   .s-art{width:38vw}
 }
 @media (min-width:1081px){.b1{bottom:-18px}.b2{top:28px}}
+
+/* ===== touch / mobile motion: smooth, quick, no sticky hover ===== */
+@media (max-width:860px),(pointer:coarse){
+  .rv,.rv.l,.rv.r{transform:translate3d(0,16px,0)}
+  .rv.z{transform:scale(.97)}
+  .rv{transition:opacity .55s ease-out,transform .6s cubic-bezier(.2,.7,.2,1)!important;transition-delay:0s!important;backface-visibility:hidden}
+  .rv.in{transform:none}
+}
+@media (hover:none){
+  .card:hover .bg{transform:none}
+  .card:hover .art,.feat:hover,.app:hover,.sw:hover,.soon-card:hover,.info a:hover,.map-btn:hover,.theme:hover,.logo:hover .mark,.step:hover .dot{transform:none}
+  .feat:hover .ic{transform:none}
+  .feat:hover::after{transform:scaleX(0)}
+  .feat:hover,.app:hover,.soon-card:hover{box-shadow:none}
+  .card,.feat,.app,.soon-card,.sw,.btn{-webkit-tap-highlight-color:transparent}
+  .card:active,.feat:active,.app:active,.soon-card:active,.btn:active{transform:scale(.98);transition:transform .15s ease-out}
+}

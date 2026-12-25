@@ -31,6 +31,7 @@ export default function PageEffects() {
       };
       requestAnimationFrame(f);
     };
+    const touchy = matchMedia("(max-width: 860px), (pointer: coarse)").matches;
     const io = new IntersectionObserver(
       (entries) => entries.forEach((e) => {
         if (!e.isIntersecting) return;
@@ -38,7 +39,9 @@ export default function PageEffects() {
         e.target.querySelectorAll<HTMLElement>("[data-count]").forEach(count);
         io.unobserve(e.target);
       }),
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+      touchy
+        ? { threshold: 0, rootMargin: "0px 0px 12% 0px" }
+        : { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
     );
     qa(".rv").forEach((el) => io.observe(el));
     offs.push(() => io.disconnect());

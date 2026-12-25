@@ -16,7 +16,7 @@ export function navigateWithCurtain(href: string, push: (h: string) => void) {
   (window as unknown as { __curtain?: boolean }).__curtain = true;
   curtain.classList.add("on");
   const anims = layers.map((l, i) =>
-    l.animate([{ transform: "translateY(100%)" }, { transform: "translateY(0)" }], { duration: 550, delay: i * 90, easing: EASE, fill: "forwards" })
+    l.animate([{ transform: "translateY(100%)" }, { transform: "translateY(0)" }], { duration: (matchMedia("(max-width: 860px)").matches ? 400 : 550), delay: i * (matchMedia("(max-width: 860px)").matches ? 60 : 90), easing: EASE, fill: "forwards" })
   );
   Promise.all(anims.map((a) => a.finished)).then(() => push(href), () => push(href));
 }
