@@ -594,19 +594,43 @@ header.scrolled .sub{color:var(--gold-3)!important}
 }
 @media (min-width:1081px){.b1{bottom:-18px}.b2{top:28px}}
 
-/* ===== touch / mobile motion: smooth, quick, no sticky hover ===== */
+/* ===== touch / mobile motion: visible, smooth, no sticky hover ===== */
 @media (max-width:860px),(pointer:coarse){
-  .rv,.rv.l,.rv.r{transform:translate3d(0,16px,0)}
-  .rv.z{transform:scale(.97)}
-  .rv{transition:opacity .55s ease-out,transform .6s cubic-bezier(.2,.7,.2,1)!important;transition-delay:0s!important;backface-visibility:hidden}
+  .rv{transform:translate3d(0,44px,0);transition:opacity .8s ease-out,transform .9s cubic-bezier(.22,1,.36,1)!important;backface-visibility:hidden;will-change:opacity,transform}
+  .rv.l{transform:translate3d(-36px,0,0)}.rv.r{transform:translate3d(36px,0,0)}
+  .rv.z{transform:scale(.9)}
   .rv.in{transform:none}
+  /* single-column lists: each card animates as it arrives, no waiting on its neighbour */
+  .card.rv,.feat.rv,.soon-card.rv{transition-delay:.05s!important}
 }
 @media (hover:none){
+  /* hover effects stop jumping under a scrolling finger ... */
+  .card:hover .art,.feat:hover,.app:hover,.sw:hover,.soon-card:hover,.info a:hover,.map-btn:hover,.theme:hover,.logo:hover .mark,.step:hover .dot,.feat:hover .ic{transform:none}
   .card:hover .bg{transform:none}
-  .card:hover .art,.feat:hover,.app:hover,.sw:hover,.soon-card:hover,.info a:hover,.map-btn:hover,.theme:hover,.logo:hover .mark,.step:hover .dot{transform:none}
-  .feat:hover .ic{transform:none}
   .feat:hover::after{transform:scaleX(0)}
   .feat:hover,.app:hover,.soon-card:hover{box-shadow:none}
   .card,.feat,.app,.soon-card,.sw,.btn{-webkit-tap-highlight-color:transparent}
   .card:active,.feat:active,.app:active,.soon-card:active,.btn:active{transform:scale(.98);transition:transform .15s ease-out}
 }
+@media (max-width:860px),(pointer:coarse){
+  /* ... and play instead when the card comes into view */
+  .card .bg{transition:transform 2.4s cubic-bezier(.22,1,.36,1) .3s!important}
+  .card.in .bg{transform:scale(1.08)!important}
+  .card h3,.card p,.card .num,.card .more,.feat h3,.feat p,.soon-card h3,.soon-card p,.soon-card .soon-badge{opacity:0}
+  .card.in .num{animation:txtUp .7s cubic-bezier(.22,1,.36,1) .35s both}
+  .card.in h3,.feat.in h3,.soon-card.in h3{animation:txtUp .8s cubic-bezier(.22,1,.36,1) .5s both}
+  .card.in p,.feat.in p,.soon-card.in p{animation:txtUp .8s cubic-bezier(.22,1,.36,1) .62s both}
+  .card.in .more,.soon-card.in .soon-badge{animation:txtUp .8s cubic-bezier(.22,1,.36,1) .74s both}
+  .card .art{animation:none}
+  .card.in .art{animation:artIn 1.3s cubic-bezier(.22,1,.36,1) .25s both,artFloat 4s ease-in-out 1.6s infinite}
+  .feat::after{transition:transform .9s cubic-bezier(.22,1,.36,1) .45s!important}
+  .feat.in::after{transform:scaleX(1)!important}
+  .feat.in .ic{animation:icSpin 1.1s cubic-bezier(.22,1,.36,1) .35s both}
+  .app.in .ic,.soon-card.in .ic{animation:icPop .9s cubic-bezier(.34,1.56,.64,1) .3s both}
+}
+@keyframes artIn{from{transform:translateY(80px) rotate(14deg) scale(.6);opacity:0}to{transform:translateY(-6px) rotate(-3deg);opacity:1}}
+@keyframes artFloat{0%,100%{transform:translateY(-6px) rotate(-3deg)}50%{transform:translateY(-14px) rotate(-1deg)}}
+@keyframes icSpin{from{transform:rotateY(-180deg) scale(.7);opacity:0}to{transform:none;opacity:1}}
+@keyframes txtUp{from{transform:translateY(22px);opacity:0}to{transform:none;opacity:1}}
+@keyframes icPop{from{transform:scale(.5);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){.card h3,.card p,.card .num,.card .more,.feat h3,.feat p,.soon-card h3,.soon-card p,.soon-card .soon-badge{opacity:1!important;animation:none!important}.card.in .art,.feat.in .ic,.app.in .ic,.soon-card.in .ic{animation:none!important}}

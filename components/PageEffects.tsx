@@ -40,7 +40,7 @@ export default function PageEffects() {
         io.unobserve(e.target);
       }),
       touchy
-        ? { threshold: 0, rootMargin: "0px 0px 12% 0px" }
+        ? { threshold: 0.15, rootMargin: "0px 0px -6% 0px" }
         : { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
     );
     qa(".rv").forEach((el) => io.observe(el));
