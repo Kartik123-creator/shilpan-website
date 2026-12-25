@@ -571,3 +571,25 @@ header.scrolled .sub{color:var(--gold-3)!important}
 .soon-cta{text-align:center;margin-top:40px}
 @media (max-width:1080px){.soon-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:600px){.soon-grid{grid-template-columns:1fr}.soon-card{padding:26px 22px}}
+
+/* ===== responsive overlap fixes ===== */
+/* product cards: picture is part of the layout (not pinned), so text always starts below it */
+.card .art{position:relative!important;top:auto;left:auto;transform:none;margin:6px auto auto;width:min(60%,230px);max-width:260px;flex:none;z-index:-2}
+.card:hover .art{transform:translateY(-10px) rotate(-4deg)}
+.card .art + .glare + .num + h3{margin-top:22px}
+@media (max-width:600px){.card{min-height:0}.card .art{width:min(56%,200px)}}
+
+/* about: on tablets and phones the badges sit in a row under the spool instead of over it */
+@media (max-width:1080px){
+  .a-vis{display:flex;flex-wrap:wrap;gap:12px;padding-inline:0}
+  .a-vis .tilt{flex:1 0 100%}
+  .a-vis .badge{position:static;animation:none;flex:1 1 150px}
+  .b1{order:2}.b2{order:3}
+}
+
+/* hero, small laptops / landscape tablets: text and picture share the width instead of colliding */
+@media (min-width:861px) and (max-width:1180px){
+  .s-content{width:min(600px,52%)}
+  .s-art{width:38vw}
+}
+@media (min-width:1081px){.b1{bottom:-18px}.b2{top:28px}}
