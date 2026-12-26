@@ -1,3 +1,4 @@
+import Gallery from "@/components/Gallery";
 import type { Metadata } from "next";
 import PageHero from "@/components/PageHero";
 import About from "@/components/About";
@@ -24,6 +25,7 @@ export default function AboutPage() {
       <JsonLd data={breadcrumb("About", "/about")} />
       <PageHero crumb="About" title="Built on Pure Copper" text="Who we are, how every coil is made, and the brand that carries it." />
       <About />
+      <Gallery />
       <Stats />
       <Process />
       <Brand />

@@ -6,6 +6,7 @@ import Products from "@/components/Products";
 import Stats from "@/components/Stats";
 import Applications from "@/components/Applications";
 import Cta from "@/components/Cta";
+import Gallery from "@/components/Gallery";
 import JsonLd from "@/components/JsonLd";
 import { webPage } from "@/lib/webpage";
 
@@ -23,6 +24,7 @@ export default function Home() {
       <About />
       <Products />
       <Stats />
+      <Gallery />
       <Applications />
       <Cta />
     </>
