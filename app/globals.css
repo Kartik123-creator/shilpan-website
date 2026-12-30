@@ -680,3 +680,10 @@ header.scrolled .sub{color:var(--gold-3)!important}
 @keyframes lbImg{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.gal-hint span,.lightbox[open],.lightbox figure{animation:none}}
 @media (max-width:600px){.gal-grid .gal-item.rv{opacity:1!important;transform:none!important;transition:none!important}.gal-grid{animation:none}}
+/* gallery row 2: packed & ready (landscape-friendly) */
+.gal-row2{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.gal-item.wide{aspect-ratio:4/3}
+@media (min-width:1081px){.gal-row2{margin-top:70px}}
+@media (max-width:1080px){.gal-row2{grid-template-columns:repeat(2,1fr)}.gal-row2 .gal-item:last-child{grid-column:1/-1;aspect-ratio:16/9}}
+@media (max-width:600px){.gal-row2{grid-template-columns:1fr;gap:14px;margin-top:10px}.gal-row2 .gal-item:last-child{aspect-ratio:4/3}}
+.gal-row2 .gal-item:last-child img{object-position:50% 16%}
