@@ -14,15 +14,15 @@ import { webPage } from "@/lib/webpage";
 export const metadata: Metadata = {
   title: "About Us",
   description: "About Shilpan Wire & Cable, a copper winding wire manufacturer at Vibrant Eureka Industrial Park (Zak), Dahegam, Gandhinagar. Our process, quality and brand.",
-  alternates: { canonical: "/about" },
-  openGraph: { url: "/about", title: "About Shilpan Wire & Cable", images: [OG_IMAGE] },
+  alternates: { canonical: "/about/" },
+  openGraph: { url: "/about/", title: "About Shilpan Wire & Cable", images: [OG_IMAGE] },
 };
 
 export default function AboutPage() {
   return (
     <>
-      <JsonLd data={webPage("/about", "About Shilpan Wire & Cable", "Copper winding wire manufacturer at Vibrant Eureka Industrial Park (Zak), Dahegam, Gandhinagar.")} />
-      <JsonLd data={breadcrumb("About", "/about")} />
+      <JsonLd data={webPage("/about/", "About Shilpan Wire & Cable", "Copper winding wire manufacturer at Vibrant Eureka Industrial Park (Zak), Dahegam, Gandhinagar.")} />
+      <JsonLd data={breadcrumb("About", "/about/")} />
       <PageHero crumb="About" title="Built on Pure Copper" text="Who we are, how every coil is made, and the brand that carries it." />
       <About />
       <Gallery />
